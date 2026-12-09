@@ -143,10 +143,10 @@ networks:
     driver: bridge 
 
 volumes:
-  mongodb_data:
-  redis_data:
-  mysql_data:
-  rabbitmq_data:
+  mongodb-data:
+  redis-data:
+  mysql-data:
+  rabbitmq-data:
 
     
 
