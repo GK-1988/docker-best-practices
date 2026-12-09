@@ -1,4 +1,4 @@
-FROM node:24.23.0
+FROM node:24.23-alpine3.24
 EXPOSE 8080
 #creates/app dir and switch to /app directory
 WORKDIR /app

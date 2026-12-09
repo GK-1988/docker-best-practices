@@ -1,4 +1,4 @@
-FROM nginx:1.26
+FROM nginx:1.26-alpine
 EXPOSE 80
 RUN rm -rf /usr/share/nginx/html/*
 RUN rm -rf /etc/nginx/nginx.conf

@@ -1,4 +1,4 @@
-FROM maven:3.10.2-eclipse-temurin-25
+FROM maven:3.10.2-eclipse-temurin-25-jre-alpine
 EXPOSE 8080
 #creates/app dir and switch to /app directory
 WORKDIR /app

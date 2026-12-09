@@ -1,4 +1,4 @@
-FROM python:3.14
+FROM python:3.14-alpine
 WORKDIR /app
 EXPOSE 8080
 COPY requirements.txt ./
