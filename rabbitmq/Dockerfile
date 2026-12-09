@@ -1,0 +1,4 @@
+FROM rabbitmq:4.0
+WORKDIR /app
+EXPOSE 8080
+
